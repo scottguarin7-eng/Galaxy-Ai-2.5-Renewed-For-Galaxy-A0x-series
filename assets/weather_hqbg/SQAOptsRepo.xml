@@ -1,0 +1,5 @@
+<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
+<map>
+    <boolean name="weather_dev_opts_enable" value="true" />
+    <string name="weather_dev_opts_detail_hq_bg_config">DHQB_Cloud=1,DHQB_Astronomy=1,DHQB_Character=0,DHQB_Far_land=1,DHQB_Fog=1,DHQB_Near_Land=1,DHQB_Rain=1,DHQB_Sandstorm=0,DHQB_Snow=0,DHQB_Thunder=1,DHQB_Performance=1</string>
+</map>
