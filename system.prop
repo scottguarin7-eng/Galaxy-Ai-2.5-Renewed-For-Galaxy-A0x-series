@@ -1,0 +1,17 @@
+# Galaxy AI Renewed (A0x Edition) - System Properties
+# Base port credit: @andrewtuff (Galaxy AI For OneUI 9.0)
+# Tuned for Galaxy A0x stability
+
+# Blur & One UI / SEP properties (test carefully on A0x)
+ro.surface_flinger.supports_background_blur=1
+ro.build.version.sep=180000
+ro.build.version.oneui=90000
+
+# Model spoof kept commented by default to avoid A0x app/system side effects
+# ro.product.model=SM-S948B
+
+# Multi-user flags (clean formatting without trailing spaces)
+fw.max_users=5
+fw.show_multiuserui=1
+fw.showhiddenusers=1
+fw.poweruserswitcher=1
