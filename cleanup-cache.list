@@ -1,0 +1,23 @@
+# Galaxy AI Renewed (A0x Edition) - Cleanup Cache Directories
+# Base port credit: @andrewtuff (Galaxy AI For OneUI 9.0)
+# One APK cache directory per line (as found in /data/system/package_cache/)
+# Lines starting with '#' are ignored.
+
+SamsungAiCore
+MhsAiService
+SketchBook
+VisionModel-Stub
+VisualCloudCore
+BixbyInterpreter
+HWResourceShare
+MediaSearch
+OfflineLanguageModel_stub
+PetService
+PhotoEditor_Full
+SamsungSmartSuggestions
+SemanticSearchCore
+TasManager
+
+# Kept commented to protect stock wallpaper & lockscreen behavior on A0x:
+# SpriteWallpaper
+# wallpaper-res
