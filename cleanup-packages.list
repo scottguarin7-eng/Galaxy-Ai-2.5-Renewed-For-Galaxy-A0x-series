@@ -1,0 +1,29 @@
+# Galaxy AI Renewed (A0x Edition) - Cleanup Packages List
+# Base port credit: @andrewtuff (Galaxy AI For OneUI 9.0)
+# Mode: stock = restore stock app, port = remove ported app
+# Format: MODE PACKAGE_NAME
+
+# Galaxy AI port packages (remove on stock restore)
+port com.samsung.android.aicore
+port com.samsung.android.mhs.ai
+port com.samsung.android.smartsuggestions
+port com.samsung.android.app.sketchbook
+port com.samsung.android.vision.model
+port com.samsung.android.hwresourceshare
+port com.samsung.mediasearch
+port com.samsung.android.offline.languagemodel
+port com.samsung.petservice
+port com.samsung.android.app.interpreter
+port com.samsung.android.hwresourceshare.storage
+port com.sec.tasmanager
+port com.samsung.android.visual.cloudcore
+
+# Stock apps that are replaced (restore on stock revert)
+stock com.samsung.android.visual.cloudcore
+stock com.samsung.android.smartsuggestions
+stock com.sec.tasmanager
+
+# Kept commented to protect wallpaper picker & photo editing on A0x:
+# stock com.sec.android.mimage.photoretouching
+# stock com.samsung.android.wallpaper.live
+# stock com.samsung.android.wallpaper.res
